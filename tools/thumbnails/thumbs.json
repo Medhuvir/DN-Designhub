@@ -98,6 +98,27 @@
     "seed": 2001568286
   },
   {
+    "id": "scrolltide-ai-studio-skill",
+    "icon": "github",
+    "title": "GitHub",
+    "sub": "Scroll Design Skill",
+    "seed": 585106033
+  },
+  {
+    "id": "elephant-goldfish-model",
+    "icon": "github",
+    "title": "GitHub",
+    "sub": "Design Review Plugin",
+    "seed": 3648067165
+  },
+  {
+    "id": "pixelrag-visual-retrieval",
+    "icon": "package",
+    "title": "PyPI",
+    "sub": "Visual Retrieval",
+    "seed": 148111614
+  },
+  {
     "id": "og-hub",
     "template": "og",
     "width": 1200,
