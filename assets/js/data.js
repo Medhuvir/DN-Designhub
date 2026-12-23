@@ -153,7 +153,7 @@ const ARTIFACTS = [
     pinned: false,
     dateAdded: "2026-08-24",
     source: "Nous Research",
-    thumbnail: "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/img/hermes-agent-banner.png",
+    thumbnail: "assets/img/thumbs/hermes-agent-local-ollama-guide.png",
   },
   {
     id: "design-extract",
